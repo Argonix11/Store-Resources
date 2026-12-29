@@ -16,6 +16,6 @@ Each game folder has its own `README.md` with install steps.
 
 ## Where do I get my store secret?
 
-In your Argonix dashboard: **VIP Store → your store → FiveM server connection**. Copy the secret
-and the API URL from there into your server config as the game's README describes. Keep the
-secret private; if it leaks, regenerate it in the dashboard and update your config.
+In your Argonix dashboard: **VIP Store → your store → Settings → FiveM server connection**. Copy the
+lines from there into your server config as the game's README describes. Keep the key private; if it
+leaks, generate a new one in the dashboard and update your config.
