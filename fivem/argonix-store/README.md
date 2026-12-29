@@ -59,7 +59,10 @@ A buyer can use an identifier that starts with `steam:`, `license:`, `license2:`
 permission resource that saves it.
 
 Commands for the end of the validity run when the time is up. If the player has bought the same
-package again, they run only after the last one ends.
+package again, they run only after the last one ends. They run only if at least one start command of the
+purchase has run (or the package has none), so nothing is taken from a player who got nothing.
+
+The validity is counted from the payment, not from the moment the player joins.
 
 ## What happens when…
 
@@ -70,7 +73,8 @@ package again, they run only after the last one ends.
 - **a second server uses the same key** — only one of them gets the purchases; the other one says so in
   the console and takes over when the first one has been silent for 10 minutes. One store belongs to
   one server: remove the key from a test copy of your server.
-- **a package's time ends before its first commands could run** — they are not run any more.
+- **a package's time ends before its first commands could run** — they are not run any more, and
+  neither are its commands for the end.
 
 ## Security notes
 
